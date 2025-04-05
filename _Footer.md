@@ -1,6 +1,6 @@
 powered by:
 
-**Microsoft Visual Studio 2022**<br>
+**Microsoft Visual Studio C++ 2022**<br>
 **Python 3.10**<br>
 **FPC - Free Pascal Compiler**<br>
 --
