@@ -1,5 +1,7 @@
-*** powered by:
+<hr>
+powered by:
 **Microsoft Visual Studio 2022<br>
 Python 3.10<br>
 FPC - Free Pascal Compiler**
-*** created by (c) 2025 paule32 - All rights reserved.
+<hr>
+created by (c) 2025 paule32 - All rights reserved.
