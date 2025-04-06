@@ -14,4 +14,4 @@ Dieses Projekt enthält Tools für die Arbeit mit OpenSSL, CSR-Verwaltung, TLS-V
 
 | Projekt                  | Download                     |
 |--------------------------|------------------------------|
-| MFC_TCP_Client_IP        | https://github.com/paule32/TerminalServer/actions/runs/14293200668/artifacts/2890129358=                   |
+| MFC_TCP_Client_IP        | [2025-04-06](https://github.com/paule32/TerminalServer/actions/runs/14293449658/artifacts/2890186148) |
