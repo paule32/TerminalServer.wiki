@@ -14,5 +14,5 @@ Dieses Projekt enthält Tools für die Arbeit mit OpenSSL, CSR-Verwaltung, TLS-V
 
 | Projekt                  | Download                     | Linux   | Windows 64-Bit  |
 |--------------------------|------------------------------|---------|-----------------|
-| MFC_TCP_Client_IP        | [2025-04-06](https://github.com/paule32/TerminalServer/releases/tag/2025-04-06)       |
-| CertTool_Export          | [2025-04-09](https://github.com/paule32/TerminalServer/releases/tag/2025-04-09_14_15) |
+| MFC_TCP_Client_IP        | [2025-04-06](https://github.com/paule32/TerminalServer/releases/tag/2025-04-06)       | | :white_check_mark: |
+| CertTool_Export          | [2025-04-09](https://github.com/paule32/TerminalServer/releases/tag/2025-04-09_14_15) | | :white_check_mark: |
